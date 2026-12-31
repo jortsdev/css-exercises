@@ -1,1 +1,21 @@
 /* Add CSS Styling */
+
+.odds {
+    background-color: #FF8BA0;
+    font-family: "Verdana", "DejaVu Sans", sans-serif;
+}
+
+#second {
+    font-size: 36px;
+    color: rgb(0, 0, 255);
+}
+
+#third {
+    font-size: 24px;
+}
+
+#fourth {
+    background-color: #98FB98;
+    font-size: 24px;
+    font-weight: bold;
+}
